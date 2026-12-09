@@ -356,12 +356,10 @@ function LiveStatusPill({
         </span>
       )}
 
-      <span
-        className={`h-3 w-px bg-white/15 ${compact ? 'hidden sm:inline-block' : ''}`}
-      />
+      <span className="hidden h-3 w-px bg-white/15 sm:inline-block" />
       <span
         style={{ color: theme.textMuted }}
-        className={`font-mono font-medium ${compact ? 'hidden sm:inline' : ''}`}
+        className="hidden font-mono font-medium sm:inline"
       >
         1080p60
       </span>
